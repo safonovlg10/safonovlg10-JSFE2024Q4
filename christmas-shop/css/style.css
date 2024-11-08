@@ -361,9 +361,10 @@ body {
 /*section best-gifts style */
 
 .best-gifts-carts-conteiner{
-    display: inline-flex;
+    display: flex;
     flex-wrap: wrap;
     gap: 12px;
+    justify-content: center;
 }
 .cart-conteiner{
     width: 310px;;
@@ -513,6 +514,9 @@ body {
     gap: 12px;
     margin-bottom: 60px;
 }
+.bg-footer{
+    background: var(--static-white);
+}
 .footer-phone-link{
     display: flex;
     text-decoration: none;
@@ -602,3 +606,59 @@ body {
 .rsschool-link:hover{
     color: #ff4646;
 }
+
+/* gifts.html style section gifts */
+.gifts{
+    margin-top: 1px;
+}
+.bg-section-gifts{
+    background-color: var(--primary);
+    background-image: url('../assets/img/bg-garland.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+.gifts-conteiner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gifts-title{
+    width: 426px;
+    height: 144px;
+    max-width: 426px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 150%;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--static-white);
+}
+.gifts-tabs-conteiner{
+    display: flex;
+    gap: 8px;
+    padding: 20px 0;
+}
+.tablinks{
+    border-radius: 12px;
+    padding: 12px 20px;
+    border: none;
+    background: none;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 130%;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--static-white); 
+    transition: 0.5s all;
+}
+.tablinks-active{
+    background: var(--static-white-20);
+}
+.tablinks:hover{
+    background: var(--static-white-20);
+}
+
