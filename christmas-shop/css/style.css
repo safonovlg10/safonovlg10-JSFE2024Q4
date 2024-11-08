@@ -90,6 +90,9 @@ body {
     text-align: center;
     color: var(--static-white);
 }
+.marg{
+    margin-bottom: -1px;
+}
 /* header style */
 
 .header-conteiner{
@@ -189,6 +192,15 @@ body {
     padding: 60px 0;
     gap: 12px;
 }
+.hero-subtitle{
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0.05em;
+    text-align: center;
+    color: var(--static-white);
+}
 .hero-title{
     font-family: var(--font-family);
     font-weight: 600;
@@ -255,7 +267,6 @@ body {
     background-position: center;
     object-fit: cover;
     border-radius: 20px;
-    
 }
 .about-subtitle{
     padding: 60px 0 20px 0;
@@ -322,7 +333,8 @@ body {
     border: 1px solid var(--static-white-40);
     border-radius: 20px;
     background: transparent;
-    
+    transition:  0.5s all;
+
 }
 .slider-btn-arrow-prev svg{
     transform: rotate(180deg);
@@ -346,17 +358,22 @@ body {
     stroke: var(--static-white);
 }
 
-
 /*section best-gifts style */
 
 .best-gifts-carts-conteiner{
     display: inline-flex;
+    flex-wrap: wrap;
     gap: 12px;
 }
 .cart-conteiner{
-    width: 310px;
+    width: 310px;;
     border-radius: 20px;
     background: var(--content-background);
+    cursor: pointer;
+    transition:  0.5s all;
+}
+.cart-conteiner:hover .cart-title{
+    color: #ff4646;
 }
 .cart-wrapper-img{
     width: 310px;
@@ -391,11 +408,17 @@ body {
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--dark);
+    transition:  0.5s all;
 }
-
+.tag-pink{
+    color: var(--tag-pink);
+}
+.tg-green{
+    color: var(--tag-green);
+}
 /*section CTA style */
 .cta{
-    margin-top: -1px;
+    margin-top: -2px;
 }
 .bg-section-cta{
     padding: 60px 0;
@@ -414,7 +437,6 @@ body {
 .cta-content{
     padding: 60px 0px;
     width: 426px;
-    /* height: 428px; */
     max-width: 426px;
     text-align: center;
 }
@@ -447,19 +469,14 @@ body {
     background: var(--static-white-40);
 }
 .timer-days{
-    /* display: inline-block;  */
     width: 80px;
     display: flex;
     flex-direction: column;
     height: 52px;
-    /* text-align: center; */
     align-items: center;
     align-content: space-between;
     justify-content: center;
 }
-/* .timer-days span{
-    display: block;
-} */
 .timer-separator{
     border: 1px solid var(--static-white-40);
     width: 22px;
@@ -486,4 +503,102 @@ body {
     text-transform: uppercase;
     text-align: center;
     color: var(--static-white);
+}
+
+/*footer style */
+
+.footer-contacts-wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 60px;
+}
+.footer-phone-link{
+    display: flex;
+    text-decoration: none;
+    flex: 1;
+    transition:  0.5s all;
+}
+.footer-phone-link:hover .footer-card-contact-text, .footer-phone-link:hover .footer-card-contact-title{
+    color: #ff4646;
+}
+.footer-card-contact{
+    flex: 1;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+    background: var(--content-background);
+}
+.footer-card-icon{
+    margin-bottom: 12px;
+}
+.footer-card-contact-text{
+    margin-bottom: 12px;
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 152%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--dark);
+    transition:  0.5s all;
+}
+.footer-card-contact-title{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 152%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--dark);
+    transition:  0.5s all;
+}
+.footer-socials-wrapper{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.footer-socials-icon-wrepper{
+    display: flex;
+    gap: 12px;
+}
+.footer-socials-icon{
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    transition:  0.5s all;
+}
+.footer-socials-icon path[stroke]{
+    transition:  0.5s all;
+}
+.footer-socials-icon:hover path[stroke]{
+    stroke: #ff4646;
+}
+.copyright{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 148%;
+    text-align: center;
+    color: var(--dark);
+}
+.rsschool-link{
+    text-decoration: none;
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0.05em;
+    text-align: center;
+    color: var(--dark);
+    transition:  0.5s all;
+}
+.rsschool-link:hover{
+    color: #ff4646;
 }
