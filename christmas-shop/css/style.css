@@ -42,16 +42,16 @@
 }
 
 body {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  min-height: 100vh;
-  margin: 0;
-  padding: 0;
-  font-family: 'Montserrat', "Allura", sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 148%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', "Allura", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 148%;
 }
 .conteiner{
     max-width: 1440px;
@@ -154,9 +154,78 @@ body {
     color: var(--dark);
     transition:  0.5s all;
 }
+.header-burger{
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: center;
+    gap: 6px;
+    width: 40px;
+    height: 40px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+.berger-link{
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 152%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--dark);
+}
 
+/* .header-burger-close-conteiner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+.header-nav-close-line{
+    position: absolute;
+    display: block;
+    width: 16px;
+    height: 2px;
+    background-color: var(--dark);
+} */
+.header-nav-close-line{
+    transition: all .3s ease-in;
+    
+}
+.header-nav-close-line-first{
+    transform: rotate(0deg);
+}
+.header-nav-close-line-second{
+    transform: rotate(0deg);
+}
+.header-burger:hover .header-nav-close-line-first{
+    transform: rotate(45deg);
+    position: absolute;
+}
+.header-burger:hover .header-nav-close-line-second{
+    transform: rotate(-45deg);
+    position: absolute;
+}
+.header-nav-berger{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+.header-nav-berger-wrapper__nav{
+    text-align: center;
+}
 /* main style */
 .main{
+    position: relative;
     flex: 1;
     margin-bottom: auto;
 }
@@ -288,7 +357,6 @@ body {
     color: var(--dark);
 }
 .about-text{
-    padding-bottom: 60px;
     font-family: var(--font-family);
     font-weight: 400;
     font-size: 16px;
@@ -661,4 +729,6 @@ body {
 .tablinks:hover{
     background: var(--static-white-20);
 }
-
+.disable{
+    display: none;
+}
