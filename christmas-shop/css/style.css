@@ -39,6 +39,7 @@
     -webkit-box-sizing: border-box;
     -moz-box-sizing: border-box;
     box-sizing: border-box;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 }
 html{
     scroll-behavior: smooth;
@@ -137,11 +138,11 @@ body {
     margin-top: 5px;
     transition:  0.5s all;
 }
-.header-nav-item a:hover{
+.header-nav-item a:hover, .header-nav-item a:focus{
     cursor: pointer;
     background: rgba(255, 70, 70, 0.1);  
 }
-.header-nav-item:hover .header-nav-item-link{
+.header-nav-item:hover .header-nav-item-link, .header-nav-item:focus .header-nav-item-link{
     color: #ff4646;
 } 
 .header-nav-item-link{
@@ -701,7 +702,6 @@ body {
 }
 .gifts-title{
     width: 426px;
-    height: 144px;
     max-width: 426px;
     font-family: var(--font-family);
     font-weight: 600;
@@ -739,4 +739,68 @@ body {
 }
 .disable{
     display: none;
+}
+
+@media screen and (max-width: 1370px){
+    .conteiner-inner{
+        padding: 0 8px;
+    } 
+}
+@media screen and (max-width: 990px){
+    .footer-contacts-wrapper {
+        flex-direction: column;
+    }
+}
+@media screen and (max-width: 890px){
+   .about-content {
+        max-width: 256px;
+        margin: 46px 60px 46px 60px;
+    }
+}
+@media screen and (max-width: 768px){
+    .header-nav{
+        display: none;
+    }
+    .header-burger{
+        display: flex;
+    }
+
+    .cta-indent {
+        margin-bottom: 20px;
+    }
+    .cta-timer-caption {
+        margin-bottom: 9px;
+    }  
+}
+@media screen and (max-width: 767px){
+   
+    .about-content-inner{
+        flex-direction: column;
+    }
+    .about-content {
+        max-width: 256px;
+        margin: 60px 60px 60px 60px;
+    }
+    .about-content{
+        max-width: 426px;
+        width: 324px;
+        align-self: center;
+    }
+ 
+}@media screen and (max-width: 510px){
+    .gifts-title{
+        width: 364px;
+    }
+    .gifts-tabs-conteiner{
+        gap: 0;
+    }
+    .tablinks{
+        padding: 12px 8px;
+    }
+    
+}
+@media screen and (max-width: 380px){
+    .about-subtitle{
+        padding: 0 0 20px 0;
+    }
 }
