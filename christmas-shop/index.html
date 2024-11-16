@@ -56,7 +56,7 @@
                     <div class="hero-content">
                         <p class="hero-subtitle">Merry Christmas</p>
                         <h1 class="hero-title">Gift yourself the magic of new possibilities</h1>
-                        <a class="primary-btn" href="gifts.html">Explore Magical Gifts</a>
+                        <a aria-haspopup="true" class="primary-btn" href="gifts.html">Explore Magical Gifts</a>
                         <p class="hero-subtitle">and Happy New Year</p>
                     </div>
                 </div>
@@ -101,7 +101,7 @@
                             <img class="slider-carousel-img" src="./assets/img/fairytale-house.png" alt="fairytale house">
                         </div>
                         <div class="slider-btn-wrapper">
-                            <button type="button" class="slider-btn slider-btn-arrow-prev " aria-label="btn-arrow-prev">
+                            <button type="button" class="slider-btn slider-btn-arrow-prev disable-events" aria-label="btn-arrow-prev">
                                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M1 7H13.5M13.5 7L7.5 1M13.5 7L7.5 13" stroke="white" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
@@ -267,5 +267,69 @@
             </div>
         </div>
     </footer>
+    <div class="modal-window"></div><!--open-modal-window  -->
+    <div class="modal-window-conteiner-cart"> <!--open-modal-window  -->
+        <div class="btn-close">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30 10L10 30" stroke="#181C29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M10 10L30 30" stroke="#181C29" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+        </div>
+        <div class="modal-window-cart-conteiner-img">
+            <!-- <img src="./assets/img/gift-for-work.png" alt="#" class="modal-window-cart-img"> -->
+        </div>
+        <div class="modal-window-cart-content-conteiner">
+            <div class="modal-cart-description-header-conteiner">
+                <h4 class="cart-subtitle">For work</h4>
+                <h3 class="cart-title">Console.log Guru</h3>
+                <p class="cart-text">Uses console.log like a crystal ball to find any issue.</p>
+            </div>
+            <div class="modal-cart-description-footer-conteiner">
+                <h4 class="superpowers-title">Adds superpowers to:</h4>
+                <ul class="superpowers-list">
+                    <li class="superpowers-item">
+                        <p class="superpowers-name">Live</p>
+                        <p class="superpowers-value">+500</p>
+                        <div class="superpowers-icon">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                        </div>
+                    </li>
+                    <li class="superpowers-item">
+                        <p class="superpowers-name">Create</p>
+                        <p class="superpowers-value">+500</p>
+                        <div class="superpowers-icon">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                        </div>
+                    </li>
+                    <li class="superpowers-item">
+                        <p class="superpowers-name">Love</p>
+                        <p class="superpowers-value">+200</p>
+                        <div class="superpowers-icon">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                        </div>
+                    </li>
+                    <li class="superpowers-item">
+                        <p class="superpowers-name">Dream</p>
+                        <p class="superpowers-value">+400</p>
+                        <div class="superpowers-icon">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                            <img src="./assets/svg/snowflake.svg" alt="snowflake">
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
 </body>
 </html>
