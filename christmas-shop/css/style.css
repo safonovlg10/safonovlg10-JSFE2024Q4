@@ -170,13 +170,15 @@ body {
     display: none;
     align-items: center;
     justify-content: center;
-    flex-wrap: wrap;
     align-content: center;
     gap: 6px;
     width: 40px;
     height: 40px;
     margin-top: 5px;
     cursor: pointer;
+}
+.header-nav-berger{
+    display: none;
 }
 .berger-link{
     font-family: var(--font-family);
@@ -203,38 +205,6 @@ body {
     height: 2px;
     background-color: var(--dark);
 } */
-.header-nav-close-line{
-    transition: all .3s ease-in;
-    
-}
-.header-nav-close-line-first{
-    transform: rotate(0deg);
-}
-.header-nav-close-line-second{
-    transform: rotate(0deg);
-}
-.header-burger:hover .header-nav-close-line-first{
-    transform: rotate(45deg);
-    position: absolute;
-}
-.header-burger:hover .header-nav-close-line-second{
-    transform: rotate(-45deg);
-    position: absolute;
-}
-.header-nav-berger{
-    position: absolute;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    background-color: white;
-}
-.header-nav-berger-wrapper__nav{
-    text-align: center;
-}
 /* main style */
 .main{
     position: relative;
@@ -881,11 +851,51 @@ body {
     }
 }
 @media screen and (max-width: 768px){
+    .disableScroll{
+        overflow: hidden;
+    }
     .header-nav{
         display: none;
     }
     .header-burger{
         display: flex;
+        flex-direction: column;
+    }
+    .header-nav-close-line{
+        display: block;
+        width: 22px;
+        height: 2px;
+        background-color: #181C29;
+        transition: all .3s ease-in;
+        
+    }
+    .header-nav-rotate-line-first{
+        transform: rotate(45deg);
+        position: absolute;
+    }
+    .header-nav-rotate-line-second{
+        transform: rotate(-45deg);
+        position: absolute;
+    }
+    .header-nav-berger{
+        position: fixed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        top: 64px;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        z-index: 1000;
+        background-color: white;
+        transition: transform 0.3s ease-in;
+        transform: translateX(0);
+    }
+    .disable-burger-menu{
+        transform: translateX(105%);
+    }
+    .header-nav-berger-wrapper__nav{
+        text-align: center;
     }
 
     .cta-indent {
