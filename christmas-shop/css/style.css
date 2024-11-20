@@ -395,23 +395,6 @@ body {
     stroke-width: 1px;
     stroke: var(--static-white);
 }
-@keyframes move-next {
-    form { margin-left: -500px;}
-    to {margin-left: -500px;}
-}
-@keyframes move-prev {
-    form { margin-left: -500px;}
-    to { margin-left: 0px;}
-}
-.transition-next{
-    /* animation-name: move-next;
-    animation-duration: 2s; */
-    transform: translateX(-300px);
-}
-.transition-prev{
-    animation-name: move-prev;
-    animation-duration: 2s;
-}
 
 /*section best-gifts style */
 
