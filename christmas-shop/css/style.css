@@ -139,10 +139,10 @@ body {
     transition:  0.5s all;
 }
 .header-nav-item a:hover, .header-nav-item a:focus{
-    cursor: pointer;
     background: rgba(255, 70, 70, 0.1);  
     color: #ff4646;
 }
+
 .header-nav-item-link{
     display: inline-block;
     border-radius: 12px;
@@ -158,11 +158,13 @@ body {
     transition:  0.5s all;
 }
 .header-nav-item-link-active a{
-    cursor: pointer;
+    cursor: default;
     background: rgba(255, 70, 70, 0.1);  
     color: #ff4646;
 }
-
+.header-nav-item-link-active a:hover{
+    cursor: default;
+}
 .disable-events{
     pointer-events: none;
 }
@@ -407,6 +409,22 @@ body {
 .active-btn svg path[stroke]{
     stroke-width: 1px;
     stroke: var(--static-white);
+}
+@keyframes move-next {
+    form { margin-left: -500px;}
+    to {margin-left: -500px;}
+}
+@keyframes move-prev {
+    form { margin-left: -500px;}
+    to { margin-left: 0px;}
+}
+.transition-next{
+    animation-name: move-next;
+    animation-duration: 2s;
+}
+.transition-prev{
+    animation-name: move-prev;
+    animation-duration: 2s;
 }
 
 /*section best-gifts style */
