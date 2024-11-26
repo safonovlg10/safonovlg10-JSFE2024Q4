@@ -183,7 +183,9 @@ body {
     text-transform: uppercase;
     color: var(--dark);
 }
-
+/* .disable-burger-menu{
+    transform: translateX(105%);
+} */
 /* .header-burger-close-conteiner{
     display: flex;
     justify-content: center;
