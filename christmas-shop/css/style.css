@@ -114,9 +114,6 @@ body {
 .logo-link{
     text-decoration: none;
 }
-.header-logo-conteiner:hover{
-    cursor: pointer;
-}
 .header-logo-icon img{
     width: 24px;
     height: 24px;
@@ -138,11 +135,6 @@ body {
     margin-top: 5px;
     transition:  0.5s all;
 }
-.header-nav-item a:hover, .header-nav-item a:focus{
-    background: rgba(255, 70, 70, 0.1);  
-    color: #ff4646;
-}
-
 .header-nav-item-link{
     display: inline-block;
     border-radius: 12px;
@@ -289,10 +281,6 @@ body {
     background: var(--dark);
     transition:  0.5s all;
 }
-.primary-btn:hover{
-    color: #181c29;
-    background: #fff;
-}
 
 /*section About style */
 
@@ -400,15 +388,8 @@ body {
     stroke-width: 1px;
     stroke: var(--static-white-40);
 }
-.slider-btn:hover{
-    background: #fff;
-}
 .slider-btn-active  {
     border: 1px solid var(--static-white);
-}
-.slider-btn:hover svg path[stroke]{
-    stroke-width: 1px;
-    stroke: #ff4646;
 }
 .active-btn svg path[stroke]{
     stroke-width: 1px;
@@ -446,9 +427,6 @@ body {
     background: var(--content-background);
     cursor: pointer;
     transition:  0.5s all;
-}
-.cart-conteiner:hover .cart-title{
-    color: #ff4646;
 }
 .cart-wrapper-img{
     width: 310px;
@@ -597,9 +575,6 @@ body {
     flex: 1;
     transition:  0.5s all;
 }
-.footer-phone-link:hover .footer-card-contact-text, .footer-phone-link:hover .footer-card-contact-title{
-    color: #ff4646;
-}
 .footer-card-contact{
     flex: 1;
     text-align: center;
@@ -655,9 +630,6 @@ body {
 .footer-socials-icon path[stroke]{
     transition:  0.5s all;
 }
-.footer-socials-icon:hover path[stroke]{
-    stroke: #ff4646;
-}
 .copyright{
     font-family: var(--font-family);
     font-weight: 400;
@@ -676,9 +648,6 @@ body {
     text-align: center;
     color: var(--dark);
     transition:  0.5s all;
-}
-.rsschool-link:hover{
-    color: #ff4646;
 }
 
 /* gifts.html style section gifts */
@@ -731,9 +700,6 @@ body {
 .tablinks-active{
     background: var(--static-white-20);
 }
-.tablinks:hover{
-    background: var(--static-white-20);
-}
 .disable{
     display: none;
 }
@@ -747,9 +713,6 @@ body {
     cursor: pointer;
     width: 40px;
     height: 40px;
-}
-.btn-close:hover{
-    opacity: 0.7;
 }
 .modal-window{
     display: flex;
