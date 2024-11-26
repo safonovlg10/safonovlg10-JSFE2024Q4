@@ -350,13 +350,17 @@ body {
 }
 
 /*section Slider style */
+.content-slider{
+    display: flex;
+    height: 200px;
+    margin-bottom: 20px;
+}
 
 .slider-carousel-wrapper{
     display: flex;
-    align-content: center;
     align-items: center;
     gap: 20px;
-    margin-bottom: 20px;
+    transition:  0.5s all;
 }
 .slider-carousel-text{
     font-family: var(--font-family);
@@ -419,8 +423,9 @@ body {
     to { margin-left: 0px;}
 }
 .transition-next{
-    animation-name: move-next;
-    animation-duration: 2s;
+    /* animation-name: move-next;
+    animation-duration: 2s; */
+    transform: translateX(-300px);
 }
 .transition-prev{
     animation-name: move-prev;
