@@ -927,3 +927,46 @@ body {
         padding: 0 0 20px 0;
     }
 }
+
+@media (hover: hover) {
+    .header-logo-conteiner:hover{
+        cursor: pointer;
+    }
+    
+    .header-nav-item a:hover, .header-nav-item a:focus{
+        cursor: pointer;
+        background: rgba(255, 70, 70, 0.1);  
+        color: #ff4646;
+    }
+    
+    .primary-btn:hover{
+        color: #181c29;
+        background: #fff;
+    }
+    
+    .slider-btn:hover{
+        background: #fff;
+    }
+    .slider-btn:hover svg path[stroke]{
+        stroke-width: 1px;
+        stroke: #ff4646;
+    }
+    .cart-conteiner:hover .cart-title{
+        color: #ff4646;
+    }
+    .footer-phone-link:hover .footer-card-contact-text, .footer-phone-link:hover .footer-card-contact-title{
+        color: #ff4646;
+    }
+    .footer-socials-icon:hover path[stroke]{
+        stroke: #ff4646;
+    }
+    .rsschool-link:hover{
+        color: #ff4646;
+    }
+    .tablinks:hover{
+        background: var(--static-white-20);
+    }
+    .btn-close:hover{
+        opacity: 0.7;
+    }
+}
