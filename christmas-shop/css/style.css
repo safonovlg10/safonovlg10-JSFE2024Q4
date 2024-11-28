@@ -350,6 +350,7 @@ body {
     display: flex;
     align-items: center;
     gap: 20px;
+    width: 1993px;
     transition:  0.5s all;
 }
 .slider-carousel-text{
@@ -362,6 +363,11 @@ body {
 }
 .slider-carousel-img{
     display: inline-block;
+    border-radius: 20px;
+    width: 200px;
+    height: 200px;
+}
+.slider-carousel-box-img{
     border-radius: 20px;
     width: 200px;
     height: 200px;
@@ -379,7 +385,7 @@ body {
     height: 56px;
     border: 1px solid var(--static-white-40);
     border-radius: 20px;
-    background: transparent;
+    background: var(--primary);
     transition:  0.5s all;
 
 }
@@ -929,6 +935,11 @@ body {
         background: #fff;
     }
     .slider-btn:hover svg path[stroke]{
+        stroke-width: 1px;
+        stroke: #ff4646;
+    }
+    .slider-btn:hover:not(.slider-btn-active), .slider-btn:hover svg path[stroke]{
+        background: var(--primary);
         stroke-width: 1px;
         stroke: #ff4646;
     }
