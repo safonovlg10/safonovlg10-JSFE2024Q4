@@ -406,7 +406,7 @@ body {
 
 /*section best-gifts style */
 
-.best-gifts-carts-conteiner{
+.best-gifts-carts-conteiner, .gifts-carts-conteiner{
     display: flex;
     flex-wrap: wrap;
     gap: 12px;

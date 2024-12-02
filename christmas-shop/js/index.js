@@ -1,15 +1,9 @@
-// import {Data} from '../giftsData.js' ;
-import {Gifts} from './Gifts.js'
-import {CreatCartTemplate} from './creatCartTemplate.js';
-
 const paramsUrl = (new URL(document.location)).searchParams;
 const body = document.body;
 const headerBurger = document.querySelector('.header-burger');
 const navMenu = document.querySelector('.header-nav-berger');
 const headerNavList = document.querySelector('.header-nav-list');
 const headerNavBergerList = document.querySelector('.header-nav-berger__list');
-const bestGiftsCartsConteiner = document.querySelector('.best-gifts-carts-conteiner');
-
 
 let windowWidth = checkWindowWidth();
 
@@ -80,19 +74,4 @@ setEvenNavLinks(headerNavList, headerNavBergerList);
 setEvenNavLinks(headerNavBergerList, headerNavList);
 headerBurger.addEventListener('click', handleBurgerMenu);
 
-// best Gifts
-const gifts = new Gifts();
-
-function appendBestGifts(){
-    let bestGifts = gifts.getRandomBestGigts();
-    addCardInDOM(bestGiftsCartsConteiner, bestGifts)
-}
-
-function addCardInDOM (objDOM, arr){
-    // console.log(objDOM,arr)
-    arr.forEach(item => {
-     objDOM.append(new CreatCartTemplate(item).createCard().getCard());
-    });
- }
- appendBestGifts();
 

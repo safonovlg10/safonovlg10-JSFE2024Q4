@@ -37,6 +37,14 @@ export function Gifts (){
          }
         return true;
      }
+    function shuffle(array) {
+        let arr = [...array];
+        for (let i = arr.length - 1; i > 0; i--) {
+          let j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr
+    }
     self.getData = function(){
         return data;
     }
@@ -59,7 +67,7 @@ export function Gifts (){
     }
     self.getGiftsToCategory = function(category){
         if(category.toLowerCase() === 'all'){
-            return self.getData()
+            return shuffle(self.getData());
         }
         return data.filter((value) => {
             return value.category.toLowerCase() === category.toLowerCase();
