@@ -454,6 +454,9 @@ body {
     color: var(--dark);
     transition:  0.5s all;
 }
+.tag-purple{
+    color: var(--tag-purple);
+}
 .tag-pink{
     color: var(--tag-pink);
 }
