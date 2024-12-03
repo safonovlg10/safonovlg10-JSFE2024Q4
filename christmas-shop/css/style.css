@@ -149,8 +149,6 @@ body {
     color: var(--dark);
     transition:  0.5s all;
 }
-
-
 .header-nav-item-link-active a{
     cursor: default;
     background: rgba(255, 70, 70, 0.1);  
@@ -203,33 +201,6 @@ body {
     height: 2px;
     background-color: var(--dark);
 } */
-
-
-.header-nav-close-line{
-    transition: all .3s ease-in;
-    
-}
-.header-nav-close-line-first{
-    transform: rotate(0deg);
-}
-.header-nav-close-line-second{
-    transform: rotate(0deg);
-}
-.header-nav-berger{
-    position: absolute;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    background-color: white;
-}
-.header-nav-berger-wrapper__nav{
-    text-align: center;
-}
-
 /* main style */
 .main{
     position: relative;
@@ -765,7 +736,7 @@ body {
     opacity: 0;
     visibility: hidden;
     background: var(--content-background);
-   
+
 }
 .modal-window-cart-conteiner-img{
     height: 230px;
@@ -820,7 +791,7 @@ body {
 .superpowers-icon svg{
     width: 16px;
     height: 16px;
-    
+
 }
 .active-icon path[fill]{
     fill: var(--primary);
@@ -859,7 +830,6 @@ body {
     background: var(--static-white);
     cursor: pointer;
 }
-
 @media screen and (max-width: 1370px){
     .conteiner-inner{
         padding: 0 8px;
@@ -893,7 +863,7 @@ body {
         height: 2px;
         background-color: #181C29;
         transition: all .3s ease-in;
-        
+
     }
     .header-nav-rotate-line-first{
         transform: rotate(45deg);
@@ -929,13 +899,14 @@ body {
     }
     .cta-timer-caption {
         margin-bottom: 9px;
+    }  
     }
     .top-scroll-btn-active{
         display: flex;
     }
-}
+
 @media screen and (max-width: 767px){
-   
+
     .about-content-inner{
         flex-direction: column;
     }
@@ -948,7 +919,7 @@ body {
         width: 324px;
         align-self: center;
     }
- 
+
 }@media screen and (max-width: 510px){
     .gifts-title{
         width: 364px;
@@ -979,18 +950,18 @@ body {
     .header-logo-conteiner:hover{
         cursor: pointer;
     }
-    
+
     .header-nav-item a:hover, .header-nav-item a:focus{
         cursor: pointer;
         background: rgba(255, 70, 70, 0.1);  
         color: #ff4646;
     }
-    
+
     .primary-btn:hover{
         color: #181c29;
         background: #fff;
     }
-    
+
     .slider-btn:hover{
         background: #fff;
     }
