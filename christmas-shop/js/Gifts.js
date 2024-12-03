@@ -1,5 +1,4 @@
 import {Data} from '../giftsData.js' ;
-import {CreatCartTemplate} from './creatCartTemplate.js';
 
 export function Gifts (){
     const self = this;
@@ -72,6 +71,9 @@ export function Gifts (){
         return data.filter((value) => {
             return value.category.toLowerCase() === category.toLowerCase();
         })
+    }
+    self.getGiftsToId = function(id){
+        return data.find(item => item.id == id);
     }
 
 

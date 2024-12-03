@@ -1,9 +1,9 @@
-import {Gifts} from './Gifts.js'
+import { gifts } from './index.js';
 import {CreatCartTemplate} from './creatCartTemplate.js';
 
-const bestGiftsCartsConteiner = document.querySelector('.best-gifts-carts-conteiner');
+const bestGiftsCartsConteiner = document.querySelector('.gifts-carts-conteiner');
 // best Gifts
-const gifts = new Gifts();
+
 
 function appendBestGifts(){
     let bestGifts = gifts.getRandomBestGigts();

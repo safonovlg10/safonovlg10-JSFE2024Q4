@@ -1,18 +1,13 @@
-import {Gifts} from './Gifts.js'
+import { gifts } from './index.js';
 import {CreatCartTemplate} from './creatCartTemplate.js';
 
 const tabsCategoryList = document.querySelector('.gifts-tabs-conteiner').children;
 const giftsCartsConteiner = document.querySelector('.gifts-carts-conteiner');
 
-const gifts = new Gifts();
-
-
 for (let i = 0; i < tabsCategoryList.length; i++) {
     tabsCategoryList[i].addEventListener('click', (event) => {
         const {target} = event;
         getGiftsToCategory(target.textContent);
-        console.log(tabsCategoryList[i])
-
         removeActiveTabs(tabsCategoryList)
         tabsCategoryList[i].classList.add('tablinks-active', 'disable-events')
 
