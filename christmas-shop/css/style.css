@@ -201,6 +201,33 @@ body {
     height: 2px;
     background-color: var(--dark);
 } */
+
+
+.header-nav-close-line{
+    transition: all .3s ease-in;
+    
+}
+.header-nav-close-line-first{
+    transform: rotate(0deg);
+}
+.header-nav-close-line-second{
+    transform: rotate(0deg);
+}
+.header-nav-berger{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+.header-nav-berger-wrapper__nav{
+    text-align: center;
+}
+
 /* main style */
 .main{
     position: relative;
