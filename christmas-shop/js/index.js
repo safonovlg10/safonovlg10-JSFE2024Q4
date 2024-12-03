@@ -91,7 +91,6 @@ modal.addEventListener('click', closeModalWindow);
 function defineIdCartToEvent(event){
     let {target} = event;
     let id = target.closest('.cart-conteiner').id;
-    console.log(id)
     insertDataInModalWindow(gifts.getGiftsToId(id));
     closeModalWindow();
 } 
@@ -125,7 +124,6 @@ function removeActiveIcon(listIcon){
 }
 
 function insertDataInModalWindow(obj){
-    console.log(superpowersIconCreate, obj)
     cartImg.style.backgroundImage = `url('${obj.src}')` || '#';
     cartImg.alt = obj.name || '#';
     cartSubtitle.textContent = obj.category || '-';
