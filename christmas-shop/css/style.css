@@ -149,6 +149,8 @@ body {
     color: var(--dark);
     transition:  0.5s all;
 }
+
+
 .header-nav-item-link-active a{
     cursor: default;
     background: rgba(255, 70, 70, 0.1);  
