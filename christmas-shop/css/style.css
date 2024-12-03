@@ -816,6 +816,21 @@ body {
 .overlay-show {
     display: block;
 }
+.top-scroll-btn{
+    position: fixed;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    bottom: 8px;
+    right: 8px;
+    border: 1px solid var(--primary);
+    border-radius: 100px;
+    width: 56px;
+    height: 56px;
+    background: var(--static-white);
+    cursor: pointer;
+}
+
 @media screen and (max-width: 1370px){
     .conteiner-inner{
         padding: 0 8px;
@@ -885,7 +900,10 @@ body {
     }
     .cta-timer-caption {
         margin-bottom: 9px;
-    }  
+    }
+    .top-scroll-btn-active{
+        display: flex;
+    }
 }
 @media screen and (max-width: 767px){
    

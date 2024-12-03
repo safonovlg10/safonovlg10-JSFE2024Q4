@@ -45,3 +45,21 @@ function addCardInDOM (objDOM, arr){
  }
  getGiftsToCategory('all');
 
+// top scroll button
+
+(function (){
+    let topScrollBtn = document.querySelector('.top-scroll-btn');
+    topScrollBtn.addEventListener('click',() =>{
+        window.scrollTo(scrollY, 0);
+    })
+    window.onscroll = () =>{
+        if (window.scrollY > 300){
+            console.log(window.scrollY)
+            topScrollBtn.classList.add('top-scroll-btn-active');
+        }
+        else{
+            topScrollBtn.classList.remove(topScrollBtn.classList.item(1));
+        }
+    }
+
+})();
