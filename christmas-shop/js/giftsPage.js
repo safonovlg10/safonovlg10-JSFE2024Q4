@@ -53,7 +53,7 @@ function addCardInDOM (objDOM, arr){
         window.scrollTo(scrollY, 0);
     })
     window.onscroll = () =>{
-        if (window.scrollY > 300){
+        if (window.scrollY > 300 ){
             topScrollBtn.classList.add('top-scroll-btn-active');
         }
         else{

@@ -183,25 +183,9 @@ body {
     text-transform: uppercase;
     color: var(--dark);
 }
-/* .disable-burger-menu{
-    transform: translateX(105%);
-} */
-/* .header-burger-close-conteiner{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
-    cursor: pointer;
-}
-.header-nav-close-line{
-    position: absolute;
-    display: block;
-    width: 16px;
-    height: 2px;
-    background-color: var(--dark);
-} */
+
 /* main style */
+
 .main{
     position: relative;
     flex: 1;
@@ -900,11 +884,10 @@ body {
     .cta-timer-caption {
         margin-bottom: 9px;
     }  
-    }
     .top-scroll-btn-active{
         display: flex;
     }
-
+}
 @media screen and (max-width: 767px){
 
     .about-content-inner{
