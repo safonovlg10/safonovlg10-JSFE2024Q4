@@ -42,6 +42,13 @@ function setEvenNavLinks(navList, crossNavList){
         navList.children[i].children[0].addEventListener('click', (event) => {
             let {target} = event;
             let eventBurger = target.closest('.header-nav-berger');
+
+            event.preventDefault();
+            let href = event.currentTarget.href;
+            setTimeout(() => {
+                window.location = href; 
+            }, 700);
+            
             if(!checkLinkActive(navList.children[i])){
                 if(eventBurger !== null && navList.children[0].children[0].childNodes[0].nodeValue !== navList.children[i].children[0].childNodes[0].nodeValue){
                     handleBurgerMenu();
