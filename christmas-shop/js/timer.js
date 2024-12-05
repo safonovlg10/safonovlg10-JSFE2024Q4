@@ -1,7 +1,7 @@
 export function Timer(){
     const self = this;
     const currentYear = new Date().getFullYear();
-    const newYear = new Date(`1 Jan ${currentYear + 1} 00:00:00`);
+    const newYear = new Date(Date.UTC(2025, 0, 1, 0, 0, 0));
 
     self.countDownTime = function(){
         const toDayDate = Date.now()

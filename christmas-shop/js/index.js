@@ -48,7 +48,7 @@ function setEvenNavLinks(navList, crossNavList){
             setTimeout(() => {
                 window.location = href; 
             }, 700);
-            
+
             if(!checkLinkActive(navList.children[i])){
                 if(eventBurger !== null && navList.children[0].children[0].childNodes[0].nodeValue !== navList.children[i].children[0].childNodes[0].nodeValue){
                     handleBurgerMenu();
