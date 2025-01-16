@@ -16,12 +16,14 @@ export class Keyboard {
                 className: 'keyboard-line'
             });
             for (let i = 48; i < 58; i++){
-                line.append(new Button({
+                const newButton = new Button({
                     id: `number_${i}`,
                     className: 'button key',
                     text: String.fromCharCode(i),
                     onClick: (e) => console.log(e)
-                }));
+                })
+                
+                line.append(newButton);
             } 
             return line;
         }
@@ -35,15 +37,19 @@ export class Keyboard {
                     className: 'keyboard-line'
                 });
                 for (let i = step; i < step + 10 && i < 91; i++){
-                    line.append(new Button({
+
+                    const newButton = new Button({
                         id: `number_${i}`,
                         className: 'button key',
                         text: String.fromCharCode(i),
                         onClick: (e) => console.log(e)
-                    }));
-                    sectionKeyboard.append(line);
-                    
+                    })
+
+                    line.append(newButton);
+                     
                 }
+
+                sectionKeyboard.append(line);
                 countLine++;
                 step += 10;
             } 

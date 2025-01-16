@@ -18,7 +18,7 @@ export class Component {
      * @param {string=} options.text - Text content of the element.
      * @param {...Component} children - Child components to be appended.
      */
-    constructor({ tag = "div", className = "", text = "", id = ""}, ...children) {
+    constructor({ tag = "div", className = "", text = "", id = "" }, ...children) {
       const node = document.createElement(tag);
       if(id){
         node.id = id;
@@ -100,6 +100,10 @@ export class Component {
      */
     toggleClass(className) {
       this.#node.classList.toggle(className);
+    }
+    
+    addClass(className) {
+      this.#node.classList.add(className)
     }
   
     /**

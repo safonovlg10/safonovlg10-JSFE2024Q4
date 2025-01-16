@@ -2,7 +2,7 @@ import { Component } from "../component.js";
 import { Button } from "../buttonComponent.js";
 import { Keyboard } from "../keyboardComponent/createKeyboardComponent.js";
 import { Main } from "../mainComponent/createMainComponent.js";
-// import { sectionKeyboard } from "../keyboardComponent/createKeyboardComponent.js";
+
 
 const buttonEasy = new Button({
   id: "level-easy",

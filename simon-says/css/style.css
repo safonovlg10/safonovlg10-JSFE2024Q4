@@ -61,6 +61,7 @@ table {
 
 
 .display-wrapper {
+    max-width: 700px;
     border-radius: 6px;
     margin-bottom: 12px;
     padding: 4px;
@@ -69,8 +70,8 @@ table {
   
   .display {
     position: relative;
-    display: flex;
-    align-items: center;
+    display: block;
+    width: calc(100% - 61px);
     height: 35px;
     overflow: auto;
     padding: 8px 28px 16px;
@@ -129,6 +130,10 @@ table {
 .button:focus {
     outline: 3px solid rgba(252, 230, 239, 0.3);
     outline-offset: 1px;
+  }
+
+ .active {
+    background-image: linear-gradient(to bottom, #757981, #bac4db);
   }
   
   .button:hover {
